@@ -1,0 +1,16 @@
+import { Injectable } from '@nestjs/common';
+
+@Injectable()
+export class UsersService {
+  private users = [
+    { id: 1, name: 'Maria', email: 'maria@teste.com' },
+    { id: 1, name: 'Maria', email: 'maria@teste.com' },
+    { id: 2, name: 'João', email: 'joao@teste.com' },
+    { id: 3, name: 'Ana', email: 'ana@teste.com' },
+  ];
+
+  findAll() {
+    return this.users;
+  }
+}
+
